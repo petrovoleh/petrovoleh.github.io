@@ -3,16 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Snackdeck Games — Calamity</title>
+  <title>SnackDeck — Mobile Apps & Party Games</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #19181a; background: #fdf8fb; }
-    h1 { color: #e93914; }
-    a { color: #e93914; font-weight: 600; }
+    :root { --bg: #fdf8fb; --fg: #19181a; --muted: #5a5560; --accent: #e93914; --card: #ffffff; --border: #ebe4ea; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: var(--fg); background: var(--bg); }
+    header { margin-bottom: 32px; }
+    h1 { color: var(--accent); margin-bottom: 6px; font-size: 2rem; }
+    .subtitle { color: var(--muted); margin-top: 0; font-size: 1.05rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px 24px; margin-bottom: 18px; }
+    .card h2 { margin-top: 0; font-size: 1.2rem; }
+    a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 0.92rem; color: var(--muted); }
   </style>
 </head>
 <body>
-  <h1>Calamity: Party Card Game</h1>
-  <p>The pass-the-phone party game where you and your friends rank life's worst disasters from 1 to 100.</p>
-  <p><a href="https://petrovoleh.github.io/calamity-privacy/">Privacy Policy</a></p>
+  <header>
+    <h1>SnackDeck</h1>
+    <p class="subtitle">Independent Mobile App &amp; Party Game Studio — Oleh Petrov</p>
+  </header>
+
+  <section class="card">
+    <h2>Calamity: Party Card Game</h2>
+    <p>The pass-the-phone party game where you and your friends rank life's worst disasters from 1 to 100.</p>
+    <p><a href="https://petrovoleh.github.io/calamity-privacy/">Privacy Policy</a></p>
+  </section>
+
+  <section class="card">
+    <h2>Mobile Applications</h2>
+    <ul>
+      <li><strong>Crisper: AI Recipes &amp; Pantry</strong> — Smart pantry tracking and meal planning.</li>
+      <li><strong>FieldProof: Job Photo Log</strong> — Organized before-and-after job documentation.</li>
+      <li><strong>PulseLink</strong> — Offline Bluetooth mesh messaging.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p><strong>Developer / Business:</strong> Oleh Petrov (SnackDeck)</p>
+    <p><strong>Location:</strong> Jonažolių g. 23-a. 81, Vilnius 04136, Lithuania</p>
+    <p><strong>Contact:</strong> <a href="mailto:oleh.petrov.dev@gmail.com">oleh.petrov.dev@gmail.com</a></p>
+  </footer>
 </body>
 </html>
